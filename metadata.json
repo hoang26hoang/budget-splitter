@@ -1,0 +1,7 @@
+{
+  "name": "Voice Budget Splitter (VND)",
+  "description": "A web application that takes Vietnamese voice input for monetary amounts, converts it to a number using AI, and splits it into three fixed budget categories: Savings (50%), Bills (30%), and Fun (20%).",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
